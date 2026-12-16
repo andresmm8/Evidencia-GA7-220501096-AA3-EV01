@@ -1,2 +1,2 @@
-CREATE DATABASE tiendaxyz_atributos
+CREATE DATABASE IF NOT EXISTS tiendaxyz_atributos
 CHARACTER SET utf8mb4;
