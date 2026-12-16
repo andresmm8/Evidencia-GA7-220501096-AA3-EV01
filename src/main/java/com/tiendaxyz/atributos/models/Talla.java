@@ -28,8 +28,8 @@ public class Talla {
     // Validaciones de los nombres en Java
     @NotBlank(message = "El nombre de la talla es obligatorio")
     @Size(max = 50, message = "El nombre no puede superar los 50 caracteres")
-    @Pattern(regexp = "^[\\p{L} ]+$", message = "El nombre solo puede contener letras y espacios")
-    
+    @Pattern(regexp = "^[\\p{L}0-9 ]+$", message = "El nombre solo puede contener letras, números y espacios")
+
     // Nombre y restricciones de la columna en el gestor de BD
     @Column(name = "nombre_talla", length = 50, nullable = false, unique = true)
     // Columna en Java
